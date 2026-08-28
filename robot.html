@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="机器人编程专区 - 代码小白屋">
+    <title>机器人编程专区 - 代码小白屋</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/robot.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&lt;/&gt;</div>
+                代码小白屋
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="questions.html">问题列表</a></li>
+                <li><a href="ask.html">我要提问</a></li>
+                <li><a href="robot.html" class="active">机器人专区</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-secondary btn-sm">登录</a>
+                <a href="register.html" class="btn btn-primary btn-sm">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="robot-hero">
+        <div class="container">
+            <div class="robot-hero-content">
+                <div class="robot-hero-badge">🤖 宇树机器人合作专区</div>
+                <h1>机器人编程专区</h1>
+                <p>从零开始学习机器人编程，探索智能硬件的无限可能</p>
+                <div class="robot-hero-actions">
+                    <a href="ask.html" class="btn btn-primary btn-lg">提问机器人问题</a>
+                    <a href="#resources" class="btn btn-outline btn-lg">浏览学习资源</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 专区介绍 -->
+    <section class="robot-intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-content">
+                    <h2>为什么选择机器人编程？</h2>
+                    <p>机器人编程是连接软件与硬件的桥梁，让你的代码真正"动"起来。无论你是想控制机器人跳舞，还是实现自主导航，这里都有你需要的答案。</p>
+                    <ul class="intro-list">
+                        <li>
+                            <span class="intro-icon">🎯</span>
+                            <div>
+                                <h4>零基础入门</h4>
+                                <p>从最简单的控制开始，循序渐进掌握机器人编程</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="intro-icon">🔧</span>
+                            <div>
+                                <h4>实战项目驱动</h4>
+                                <p>通过真实项目学习，每个知识点都有实际应用</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="intro-icon">🤝</span>
+                            <div>
+                                <h4>专家指导</h4>
+                                <p>资深机器人工程师答疑，帮你解决实际问题</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="intro-visual">
+                    <div class="robot-animation">
+                        <div class="robot-body">
+                            <div class="robot-head">
+                                <div class="robot-eye left"></div>
+                                <div class="robot-eye right"></div>
+                            </div>
+                            <div class="robot-torso"></div>
+                            <div class="robot-arm left"></div>
+                            <div class="robot-arm right"></div>
+                            <div class="robot-leg left"></div>
+                            <div class="robot-leg right"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门问题 -->
+    <section class="robot-questions">
+        <div class="container">
+            <div class="section-header">
+                <h2>热门机器人问题</h2>
+                <p>看看其他机器人爱好者都在问什么</p>
+            </div>
+            <div class="questions-grid">
+                <div class="question-card">
+                    <div class="question-votes">👍 23</div>
+                    <h3 class="question-title">
+                        <a href="#">宇树机器人如何用Python控制运动？</a>
+                    </h3>
+                    <div class="question-excerpt">
+                        刚入手宇树机器狗，想用Python控制它的基本运动（前进、后退、转弯）。请问应该使用哪个SDK？
+                    </div>
+                    <div class="question-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">宇树</span>
+                        <span class="tag">运动控制</span>
+                    </div>
+                    <div class="question-meta">
+                        <span>💬 8个回答</span>
+                        <span>👁️ 234次浏览</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-votes">👍 18</div>
+                    <h3 class="question-title">
+                        <a href="#">如何实现机器人的自主避障？</a>
+                    </h3>
+                    <div class="question-excerpt">
+                        想让机器人在复杂环境中自主导航，避开障碍物。需要哪些传感器？算法怎么实现？
+                    </div>
+                    <div class="question-tags">
+                        <span class="tag">避障</span>
+                        <span class="tag">传感器</span>
+                        <span class="tag">导航</span>
+                    </div>
+                    <div class="question-meta">
+                        <span>💬 6个回答</span>
+                        <span>👁️ 189次浏览</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-votes">👍 15</div>
+                    <h3 class="question-title">
+                        <a href="#">ROS系统入门教程推荐？</a>
+                    </h3>
+                    <div class="question-excerpt">
+                        想学习ROS（机器人操作系统），但不知道从哪里开始。有没有适合初学者的教程推荐？
+                    </div>
+                    <div class="question-tags">
+                        <span class="tag">ROS</span>
+                        <span class="tag">入门</span>
+                        <span class="tag">教程</span>
+                    </div>
+                    <div class="question-meta">
+                        <span>💬 5个回答</span>
+                        <span>👁️ 156次浏览</span>
+                    </div>
+                </div>
+
+                <div class="question-card">
+                    <div class="question-votes">👍 12</div>
+                    <h3 class="question-title">
+                        <a href="#">机器人视觉识别如何实现？</a>
+                    </h3>
+                    <div class="question-excerpt">
+                        想给机器人添加视觉功能，能识别物体和人脸。应该用什么硬件和算法？
+                    </div>
+                    <div class="question-tags">
+                        <span class="tag">视觉识别</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">深度学习</span>
+                    </div>
+                    <div class="question-meta">
+                        <span>💬 4个回答</span>
+                        <span>👁️ 134次浏览</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="questions.html" class="btn btn-outline">查看更多问题</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习资源 -->
+    <section class="robot-resources" id="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2>学习资源</h2>
+                <p>从入门到精通，系统学习机器人编程</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>入门教程</h3>
+                    <p>零基础入门机器人编程，了解基本概念和开发环境搭建</p>
+                    <ul class="resource-list">
+                        <li><a href="#">机器人编程基础</a></li>
+                        <li><a href="#">Python机器人控制</a></li>
+                        <li><a href="#">传感器数据读取</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">🎬</div>
+                    <h3>视频课程</h3>
+                    <p>跟随视频一步步学习，边看边练效果更好</p>
+                    <ul class="resource-list">
+                        <li><a href="#">宇树机器人入门</a></li>
+                        <li><a href="#">ROS系统实战</a></li>
+                        <li><a href="#">机器人导航实现</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">💻</div>
+                    <h3>实战项目</h3>
+                    <p>通过真实项目巩固知识，积累实战经验</p>
+                    <ul class="resource-list">
+                        <li><a href="#">自动避障小车</a></li>
+                        <li><a href="#">机器人舞蹈控制</a></li>
+                        <li><a href="#">物体抓取系统</a></li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">📚</div>
+                    <h3>参考文档</h3>
+                    <p>查阅官方文档和API，解决具体问题</p>
+                    <ul class="resource-list">
+                        <li><a href="#">宇树SDK文档</a></li>
+                        <li><a href="#">ROS API参考</a></li>
+                        <li><a href="#">传感器手册</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 学习路径 -->
+    <section class="robot-path">
+        <div class="container">
+            <div class="section-header">
+                <h2>学习路径</h2>
+                <p>按照这个路径，从零基础到独立开发</p>
+            </div>
+            <div class="path-timeline">
+                <div class="path-item">
+                    <div class="path-number">1</div>
+                    <div class="path-content">
+                        <h3>基础阶段（1-2周）</h3>
+                        <p>了解机器人基本概念，搭建开发环境，学习Python基础</p>
+                        <div class="path-tags">
+                            <span class="tag">Python基础</span>
+                            <span class="tag">环境搭建</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="path-item">
+                    <div class="path-number">2</div>
+                    <div class="path-content">
+                        <h3>控制阶段（2-3周）</h3>
+                        <p>学习机器人运动控制，实现基本动作和传感器数据读取</p>
+                        <div class="path-tags">
+                            <span class="tag">运动控制</span>
+                            <span class="tag">传感器</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="path-item">
+                    <div class="path-number">3</div>
+                    <div class="path-content">
+                        <h3>进阶阶段（3-4周）</h3>
+                        <p>学习ROS系统，实现自主导航和避障功能</p>
+                        <div class="path-tags">
+                            <span class="tag">ROS</span>
+                            <span class="tag">导航算法</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="path-item">
+                    <div class="path-number">4</div>
+                    <div class="path-content">
+                        <h3>实战阶段（4周+）</h3>
+                        <p>完成综合项目，参与竞赛，积累实战经验</p>
+                        <div class="path-tags">
+                            <span class="tag">项目实战</span>
+                            <span class="tag">竞赛参与</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 合作伙伴 -->
+    <section class="robot-partners">
+        <div class="container">
+            <div class="section-header">
+                <h2>合作伙伴</h2>
+                <p>感谢宇树机器人对代码小白屋的支持</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-logo">🤖</div>
+                    <div class="partner-name">宇树科技</div>
+                    <div class="partner-desc">全球领先的机器人公司</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🎓</div>
+                    <div class="partner-name">清华大学</div>
+                    <div class="partner-desc">机器人实验室合作</div>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🏢</div>
+                    <div class="partner-name">华为</div>
+                    <div class="partner-desc">技术培训合作</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">&lt;/&gt;</div>
+                        代码小白屋
+                    </a>
+                    <p>让每个人都能学会编程。我们致力于为编程初学者提供友好、专业的学习交流平台，帮助零基础人群轻松入门编程。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="questions.html">问题列表</a></li>
+                        <li><a href="ask.html">我要提问</a></li>
+                        <li><a href="robot.html">机器人专区</a></li>
+                        <li><a href="challenge.html">编程挑战</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>学习资源</h4>
+                    <ul>
+                        <li><a href="#">Python入门</a></li>
+                        <li><a href="#">JavaScript基础</a></li>
+                        <li><a href="#">机器人编程</a></li>
+                        <li><a href="#">数据结构</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">项目介绍</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">开源项目</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 代码小白屋. All rights reserved. | 面向编程初学者的问答社区</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="提问 - 代码小白屋">
+    <title>我要提问 - 代码小白屋</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/ask.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&lt;/&gt;</div>
+                代码小白屋
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="questions.html">问题列表</a></li>
+                <li><a href="ask.html" class="active">我要提问</a></li>
+                <li><a href="robot.html">机器人专区</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-secondary btn-sm">登录</a>
+                <a href="register.html" class="btn btn-primary btn-sm">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <div class="container">
+            <div class="ask-wrapper">
+                <div class="ask-header">
+                    <h1>我要提问</h1>
+                    <p>别担心，这里没有"小白问题"，每个问题都值得被认真回答</p>
+                </div>
+
+                <div class="ask-tips">
+                    <div class="tip-icon">💡</div>
+                    <div class="tip-content">
+                        <h4>提问小贴士</h4>
+                        <ul>
+                            <li>标题要简洁明了，概括问题核心</li>
+                            <li>详细描述问题现象和期望结果</li>
+                            <li>提供你尝试过的方法和遇到的困难</li>
+                            <li>附上相关代码和错误信息（如有）</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <form class="ask-form">
+                    <!-- 步骤1：选择分类 -->
+                    <div class="form-step active" data-step="1">
+                        <div class="step-header">
+                            <div class="step-number">1</div>
+                            <div class="step-info">
+                                <h3>选择问题分类</h3>
+                                <p>选择最相关的分类，帮助其他用户快速找到你的问题</p>
+                            </div>
+                        </div>
+                        <div class="category-grid">
+                            <label class="category-option">
+                                <input type="radio" name="category" value="python">
+                                <div class="category-card">
+                                    <span class="category-icon">🐍</span>
+                                    <span class="category-name">Python</span>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="web">
+                                <div class="category-card">
+                                    <span class="category-icon">🌐</span>
+                                    <span class="category-name">Web开发</span>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="robot">
+                                <div class="category-card">
+                                    <span class="category-icon">🤖</span>
+                                    <span class="category-name">机器人编程</span>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="data">
+                                <div class="category-card">
+                                    <span class="category-icon">📊</span>
+                                    <span class="category-name">数据结构</span>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="other">
+                                <div class="category-card">
+                                    <span class="category-icon">❓</span>
+                                    <span class="category-name">其他问题</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 步骤2：描述问题 -->
+                    <div class="form-step" data-step="2">
+                        <div class="step-header">
+                            <div class="step-number">2</div>
+                            <div class="step-info">
+                                <h3>描述你的问题</h3>
+                                <p>详细描述问题，帮助其他人更好地理解并提供帮助</p>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="title">问题标题 *</label>
+                            <input type="text" id="title" placeholder="例如：Python中如何实现列表去重？" required>
+                            <div class="input-hint">标题要简洁，包含关键词，便于搜索</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="description">问题详情 *</label>
+                            <textarea id="description" rows="8" placeholder="请详细描述：&#10;1. 问题现象是什么？&#10;2. 你期望的结果是什么？&#10;3. 你尝试过哪些方法？&#10;4. 遇到了什么困难？" required></textarea>
+                            <div class="input-hint">支持Markdown格式，可插入代码块</div>
+                        </div>
+                    </div>
+
+                    <!-- 步骤3：补充信息 -->
+                    <div class="form-step" data-step="3">
+                        <div class="step-header">
+                            <div class="step-number">3</div>
+                            <div class="step-info">
+                                <h3>补充相关信息</h3>
+                                <p>提供更多信息，让回答者更容易帮你解决问题</p>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="tags">标签（最多5个）</label>
+                                <input type="text" id="tags" placeholder="用逗号分隔，如：Python, 列表, 去重">
+                                <div class="input-hint">添加相关标签，让更多人看到你的问题</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="environment">运行环境</label>
+                                <select id="environment">
+                                    <option value="">选择环境（可选）</option>
+                                    <option value="windows">Windows</option>
+                                    <option value="macos">macOS</option>
+                                    <option value="linux">Linux</option>
+                                    <option value="online">在线编辑器</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="code">相关代码（可选）</label>
+                            <textarea id="code" rows="6" placeholder="粘贴你的代码，帮助其他人理解问题..."></textarea>
+                            <div class="input-hint">代码会自动格式化，支持语法高亮</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="error">错误信息（如有）</label>
+                            <textarea id="error" rows="4" placeholder="粘贴完整的错误信息..."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- 步骤4：预览和提交 -->
+                    <div class="form-step" data-step="4">
+                        <div class="step-header">
+                            <div class="step-number">4</div>
+                            <div class="step-info">
+                                <h3>预览和提交</h3>
+                                <p>检查你的问题，确保信息完整准确</p>
+                            </div>
+                        </div>
+                        <div class="preview-card">
+                            <h3 class="preview-title" id="preview-title">问题标题将在这里显示</h3>
+                            <div class="preview-category" id="preview-category">分类</div>
+                            <div class="preview-content" id="preview-content">
+                                问题详情将在这里显示...
+                            </div>
+                            <div class="preview-tags" id="preview-tags">
+                                <span class="tag">标签</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 导航按钮 -->
+                    <div class="form-navigation">
+                        <button type="button" class="btn btn-secondary" id="prevBtn" disabled>上一步</button>
+                        <button type="button" class="btn btn-primary" id="nextBtn">下一步</button>
+                        <button type="submit" class="btn btn-primary" id="submitBtn" style="display: none;">提交问题</button>
+                    </div>
+                </form>
+
+                <!-- 新手保护提示 -->
+                <div class="newbie-protection">
+                    <div class="protection-icon">🛡️</div>
+                    <div class="protection-content">
+                        <h4>新手保护期</h4>
+                        <p>你是新用户，你的前10个问题将享受保护期，不会被轻易关闭。我们鼓励提问，帮助你安心学习！</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">&lt;/&gt;</div>
+                        代码小白屋
+                    </a>
+                    <p>让每个人都能学会编程。我们致力于为编程初学者提供友好、专业的学习交流平台，帮助零基础人群轻松入门编程。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="questions.html">问题列表</a></li>
+                        <li><a href="ask.html">我要提问</a></li>
+                        <li><a href="robot.html">机器人专区</a></li>
+                        <li><a href="challenge.html">编程挑战</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>学习资源</h4>
+                    <ul>
+                        <li><a href="#">Python入门</a></li>
+                        <li><a href="#">JavaScript基础</a></li>
+                        <li><a href="#">机器人编程</a></li>
+                        <li><a href="#">数据结构</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">项目介绍</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">开源项目</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 代码小白屋. All rights reserved. | 面向编程初学者的问答社区</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/ask.js"></script>
+</body>
+</html>

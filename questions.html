@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="浏览编程问题 - 代码小白屋">
+    <title>问题列表 - 代码小白屋</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/questions.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">&lt;/&gt;</div>
+                代码小白屋
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="questions.html" class="active">问题列表</a></li>
+                <li><a href="ask.html">我要提问</a></li>
+                <li><a href="robot.html">机器人专区</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-secondary btn-sm">登录</a>
+                <a href="register.html" class="btn btn-primary btn-sm">免费注册</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- 侧边栏 -->
+                <aside class="sidebar">
+                    <div class="sidebar-card">
+                        <h3>分类筛选</h3>
+                        <ul class="category-list">
+                            <li class="active">
+                                <a href="#">
+                                    <span class="category-icon">📋</span>
+                                    全部问题
+                                    <span class="category-count">1,247</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span class="category-icon">🐍</span>
+                                    Python
+                                    <span class="category-count">456</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span class="category-icon">🌐</span>
+                                    Web开发
+                                    <span class="category-count">389</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span class="category-icon">🤖</span>
+                                    机器人编程
+                                    <span class="category-count">234</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span class="category-icon">📊</span>
+                                    数据结构
+                                    <span class="category-count">178</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>热门标签</h3>
+                        <div class="tag-cloud">
+                            <a href="#" class="tag">Python基础</a>
+                            <a href="#" class="tag">JavaScript</a>
+                            <a href="#" class="tag">机器学习</a>
+                            <a href="#" class="tag">机器人控制</a>
+                            <a href="#" class="tag">数据分析</a>
+                            <a href="#" class="tag">Web前端</a>
+                            <a href="#" class="tag">数据库</a>
+                            <a href="#" class="tag">算法</a>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- 问题列表 -->
+                <div class="questions-main">
+                    <div class="questions-header">
+                        <h1>问题列表</h1>
+                        <div class="questions-actions">
+                            <div class="search-box">
+                                <input type="text" placeholder="搜索问题..." class="search-input">
+                                <button class="search-btn">🔍</button>
+                            </div>
+                            <a href="ask.html" class="btn btn-primary">我要提问</a>
+                        </div>
+                    </div>
+
+                    <div class="questions-filters">
+                        <button class="filter-btn active">最新</button>
+                        <button class="filter-btn">热门</button>
+                        <button class="filter-btn">未回答</button>
+                        <button class="filter-btn">已解决</button>
+                    </div>
+
+                    <div class="questions-list">
+                        <!-- 问题项 -->
+                        <div class="question-item">
+                            <div class="question-votes">
+                                <div class="vote-btn">▲</div>
+                                <div class="vote-count">12</div>
+                                <div class="vote-btn">▼</div>
+                            </div>
+                            <div class="question-content">
+                                <div class="question-status solved">已解决</div>
+                                <h3 class="question-title">
+                                    <a href="question-detail.html">Python中如何实现列表去重？</a>
+                                </h3>
+                                <div class="question-excerpt">
+                                    我有一个包含重复元素的列表，想要去除重复项，但要保持原有顺序。尝试了set()方法，但顺序会变。请问有什么好的方法？
+                                </div>
+                                <div class="question-tags">
+                                    <a href="#" class="tag">Python</a>
+                                    <a href="#" class="tag">列表</a>
+                                    <a href="#" class="tag">去重</a>
+                                </div>
+                                <div class="question-meta">
+                                    <span class="meta-item">
+                                        <span class="user-avatar">张</span>
+                                        <span class="user-name">张晓琳</span>
+                                    </span>
+                                    <span class="meta-item">⏱️ 2小时前</span>
+                                    <span class="meta-item">👁️ 156次浏览</span>
+                                    <span class="meta-item">💬 5个回答</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题项 -->
+                        <div class="question-item">
+                            <div class="question-votes">
+                                <div class="vote-btn">▲</div>
+                                <div class="vote-count">8</div>
+                                <div class="vote-btn">▼</div>
+                            </div>
+                            <div class="question-content">
+                                <div class="question-status unanswered">待回答</div>
+                                <h3 class="question-title">
+                                    <a href="#">如何用Python读取CSV文件并生成统计图表？</a>
+                                </h3>
+                                <div class="question-excerpt">
+                                    我想用Python处理一个销售数据CSV文件，需要读取数据、计算统计值，然后生成柱状图。请问应该用什么库？有示例代码吗？
+                                </div>
+                                <div class="question-tags">
+                                    <a href="#" class="tag">Python</a>
+                                    <a href="#" class="tag">pandas</a>
+                                    <a href="#" class="tag">matplotlib</a>
+                                </div>
+                                <div class="question-meta">
+                                    <span class="meta-item">
+                                        <span class="user-avatar">王</span>
+                                        <span class="user-name">王建国</span>
+                                    </span>
+                                    <span class="meta-item">⏱️ 5小时前</span>
+                                    <span class="meta-item">👁️ 89次浏览</span>
+                                    <span class="meta-item">💬 2个回答</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题项 -->
+                        <div class="question-item">
+                            <div class="question-votes">
+                                <div class="vote-btn">▲</div>
+                                <div class="vote-count">15</div>
+                                <div class="vote-btn">▼</div>
+                            </div>
+                            <div class="question-content">
+                                <div class="question-status solved">已解决</div>
+                                <h3 class="question-title">
+                                    <a href="#">宇树机器人如何用Python控制运动？</a>
+                                </h3>
+                                <div class="question-excerpt">
+                                    刚入手宇树机器狗，想用Python控制它的基本运动（前进、后退、转弯）。请问应该使用哪个SDK？有简单的示例代码吗？
+                                </div>
+                                <div class="question-tags">
+                                    <a href="#" class="tag">机器人编程</a>
+                                    <a href="#" class="tag">宇树</a>
+                                    <a href="#" class="tag">Python</a>
+                                </div>
+                                <div class="question-meta">
+                                    <span class="meta-item">
+                                        <span class="user-avatar">李</span>
+                                        <span class="user-name">李明轩</span>
+                                    </span>
+                                    <span class="meta-item">⏱️ 1天前</span>
+                                    <span class="meta-item">👁️ 234次浏览</span>
+                                    <span class="meta-item">💬 8个回答</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题项 -->
+                        <div class="question-item">
+                            <div class="question-votes">
+                                <div class="vote-btn">▲</div>
+                                <div class="vote-count">6</div>
+                                <div class="vote-btn">▼</div>
+                            </div>
+                            <div class="question-content">
+                                <div class="question-status pending">审核中</div>
+                                <h3 class="question-title">
+                                    <a href="#">JavaScript中async/await如何处理错误？</a>
+                                </h3>
+                                <div class="question-excerpt">
+                                    在使用async/await时，如果API调用失败，如何优雅地处理错误？try/catch是最优解吗？有没有更好的错误处理模式？
+                                </div>
+                                <div class="question-tags">
+                                    <a href="#" class="tag">JavaScript</a>
+                                    <a href="#" class="tag">async/await</a>
+                                    <a href="#" class="tag">错误处理</a>
+                                </div>
+                                <div class="question-meta">
+                                    <span class="meta-item">
+                                        <span class="user-avatar">陈</span>
+                                        <span class="user-name">陈小明</span>
+                                    </span>
+                                    <span class="meta-item">⏱️ 2天前</span>
+                                    <span class="meta-item">👁️ 67次浏览</span>
+                                    <span class="meta-item">💬 3个回答</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 问题项 -->
+                        <div class="question-item">
+                            <div class="question-votes">
+                                <div class="vote-btn">▲</div>
+                                <div class="vote-count">23</div>
+                                <div class="vote-btn">▼</div>
+                            </div>
+                            <div class="question-content">
+                                <div class="question-status solved">已解决</div>
+                                <h3 class="question-title">
+                                    <a href="#">零基础如何开始学习数据分析？</a>
+                                </h3>
+                                <div class="question-excerpt">
+                                    我是文科背景，想转行做数据分析。应该先学什么？Python、SQL、Excel？有没有推荐的学习路径和资源？
+                                </div>
+                                <div class="question-tags">
+                                    <a href="#" class="tag">数据分析</a>
+                                    <a href="#" class="tag">学习路径</a>
+                                    <a href="#" class="tag">转行</a>
+                                </div>
+                                <div class="question-meta">
+                                    <span class="meta-item">
+                                        <span class="user-avatar">刘</span>
+                                        <span class="user-name">刘芳</span>
+                                    </span>
+                                    <span class="meta-item">⏱️ 3天前</span>
+                                    <span class="meta-item">👁️ 456次浏览</span>
+                                    <span class="meta-item">💬 12个回答</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 分页 -->
+                    <div class="pagination">
+                        <a href="#" class="page-btn">上一页</a>
+                        <a href="#" class="page-num active">1</a>
+                        <a href="#" class="page-num">2</a>
+                        <a href="#" class="page-num">3</a>
+                        <span class="page-ellipsis">...</span>
+                        <a href="#" class="page-num">10</a>
+                        <a href="#" class="page-btn">下一页</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">&lt;/&gt;</div>
+                        代码小白屋
+                    </a>
+                    <p>让每个人都能学会编程。我们致力于为编程初学者提供友好、专业的学习交流平台，帮助零基础人群轻松入门编程。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>产品</h4>
+                    <ul>
+                        <li><a href="questions.html">问题列表</a></li>
+                        <li><a href="ask.html">我要提问</a></li>
+                        <li><a href="robot.html">机器人专区</a></li>
+                        <li><a href="challenge.html">编程挑战</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>学习资源</h4>
+                    <ul>
+                        <li><a href="#">Python入门</a></li>
+                        <li><a href="#">JavaScript基础</a></li>
+                        <li><a href="#">机器人编程</a></li>
+                        <li><a href="#">数据结构</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>关于我们</h4>
+                    <ul>
+                        <li><a href="#">项目介绍</a></li>
+                        <li><a href="#">联系我们</a></li>
+                        <li><a href="#">加入我们</a></li>
+                        <li><a href="#">开源项目</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 代码小白屋. All rights reserved. | 面向编程初学者的问答社区</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
